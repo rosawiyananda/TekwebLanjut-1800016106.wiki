@@ -60,6 +60,8 @@ Langkah terakhir: (Mendistribusikan Aplikasi ke Website)
 2. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat
 ![image](https://user-images.githubusercontent.com/62321699/79089778-96066780-7d71-11ea-91e4-a78fc6034272.png)
 3. Akses melalui browser dengan alamat localhost/buku-alamat
+![image](https://user-images.githubusercontent.com/62321699/79089872-f5647780-7d71-11ea-92e3-f5c08615271b.png)
+Selesai.
 
 
 
