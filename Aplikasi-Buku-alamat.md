@@ -58,6 +58,8 @@ Langkah terakhir: (Mendistribusikan Aplikasi ke Website)
 1. Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar 
    dapat dijalankan pada browser. Jalankan perintah `ng build --base-href ./`
 2. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat
+![image](https://user-images.githubusercontent.com/62321699/79089778-96066780-7d71-11ea-91e4-a78fc6034272.png)
+3. Akses melalui browser dengan alamat localhost/buku-alamat
 
 
 
