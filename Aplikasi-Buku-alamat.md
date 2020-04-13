@@ -46,6 +46,18 @@ Langkah tiga (Menyediakan Data pada API)
    Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. 
 2. Buatlah database baru dengan nama buku_alamat.
 ![image](https://user-images.githubusercontent.com/62321699/79069220-cc52d100-7cf6-11ea-8de7-80287291725f.png)
+![image](https://user-images.githubusercontent.com/62321699/79089369-1a57eb00-7d70-11ea-91e2-98ce28f02e8b.png)
+3. Isikan Query nya
+![image](https://user-images.githubusercontent.com/62321699/79071814-e8ab3980-7d07-11ea-9be7-3a2dbd522a0d.png)
+4. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database 
+   yang sudah kita buat pada langkah pertama.
+![image](https://user-images.githubusercontent.com/62321699/79070488-6a976480-7d00-11ea-802b-36279d4aa9e1.png)
+
+![image](https://user-images.githubusercontent.com/62321699/79070604-2b1d4800-7d01-11ea-8b6b-7658153d448a.png)
+Langkah terakhir: (Mendistribusikan Aplikasi ke Website)
+1. Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar 
+   dapat dijalankan pada browser. Jalankan perintah `ng build --base-href ./`
+2. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat
 
 
 
